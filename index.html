@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Maze Balls</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="title">Maze Balls</div>
+        <div class="hud">
+          <div class="hud-item">Счёт: <span id="score">0</span></div>
+          <div class="hud-item">Осталось: <span id="left">0</span></div>
+        </div>
+      </header>
+
+      <main class="main">
+        <canvas id="game" width="640" height="480" aria-label="Maze game"></canvas>
+
+        <section class="touch" aria-label="Touch controls">
+          <div class="dpad">
+            <button class="btn" data-dir="up" aria-label="Up">▲</button>
+            <div class="mid">
+              <button class="btn" data-dir="left" aria-label="Left">◀</button>
+              <button class="btn" data-dir="down" aria-label="Down">▼</button>
+              <button class="btn" data-dir="right" aria-label="Right">▶</button>
+            </div>
+          </div>
+
+          <button class="btn restart" id="restart" aria-label="Restart">R</button>
+        </section>
+        <div class="help">
+          Стрелки или сенсорные кнопки/свайпы — движение. R — рестарт.
+        </div>
+      </main>
+    </div>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
